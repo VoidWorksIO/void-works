@@ -11,8 +11,8 @@ export const products: Product[] = [
     name: 'GBx',
     tag: 'iOS',
     description: 'A harm reduction mobile application designed to promote safety and informed decision-making.',
-    url: 'https://apps.apple.com/us/app/gbx/id6749517571',
-    linkText: 'View on the App Store',
+    url: 'https://dosegbx.com',
+    linkText: 'Visit dosegbx.com',
   },
   {
     name: 'Checkmark',
