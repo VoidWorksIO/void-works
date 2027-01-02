@@ -1,4 +1,5 @@
 import { Analytics } from '@vercel/analytics/next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import type { Metadata } from 'next'
 import { IBM_Plex_Mono, Instrument_Sans } from 'next/font/google'
 
@@ -32,6 +33,7 @@ function RootLayout({ children }: Readonly<{ children: React.ReactNode }>): Reac
         {children}
         <ProductlaneWidget />
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )
